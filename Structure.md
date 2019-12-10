@@ -18,7 +18,7 @@
 **Edge** - an 3D edge is a particular type Curve3D. Belong to Opening  [Wiki] (https://en.wikipedia.org/wiki/Edge_(geometry))  
 **PlanarBoudry** - list of PlanarEdges   
 **Opening** - Window, Door, Rooflight belong to Panel made by Edges, could be converted to PlanarBoudry   
-**Panel** - Wall, Floor, Roof that might have Openings or Shade made by Edges, could be converted to PlanarBoudry   
+**Panel** - Wall, Floor, Roof that might have Openings or Shade made by Edges, could be converted to PlanarBoudry, could be converted to Face for geometry only      
 **Space** - Manifold/ watertight Space belong to Building, made by Panels  [Wiki](https://en.wikipedia.org/wiki/Topological_space)  
 **Levels** - list of Levels contrains elevation       
 **Building** - cluster of one or more spaces and panels, contains Levels    
