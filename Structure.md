@@ -4,13 +4,19 @@
 
 ### 2D - Planar
 **Point2D** - a point is a primitive notion upon which the geometry is built, described in 2D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
-**Polygon2D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 2D define by points.[Wiki](https://en.wikipedia.org/wiki/Polygon)   
+**Segment2D** - a line segment is a part of a line that is bounded by two distinct end points  [Wiki](https://en.wikipedia.org/wiki/Line_segment)  
+
+**Polygon2D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 2D define by points, can query Segment2D.[Wiki](https://en.wikipedia.org/wiki/Polygon)
+**BoundingBox2D** -  described in 2D [Wiki](https://en.wikipedia.org/wiki/Minimum_bounding_box) could be query any any geometry apart from Point2D.     
 **ICurve2D** -  described in 2D.   
+**IGeometry2D** -  any object above in 2D.   
 
 ### 3D - Spatial
 **Point3D** - a point is a primitive notion upon which the geometry is built, described in 3D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
 **Polygon3D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon)   
 **ICurve3D** -  described in 2D.   
+**IGeometry3D** -  anyobject above in 3D.   
+**IGeometry** -  any object above in 2D or 3D.   
 
 ## Analytical
 
