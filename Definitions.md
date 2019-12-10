@@ -7,3 +7,8 @@ Welcome to SAM Documentation here is some definitions:
 **Modify** - modify, update the value of a parameter  
 **Remove** - remove, delet a parameter  
 **Append** - add to the end of a list/collection  
+
+### Grasshopper Nodes explained  
+`_Input` - input Required   
+`Input_` - input Optional   
+`_Input_` - input Default
