@@ -7,7 +7,7 @@
 **Segment2D** - a line segment is a part of a line that is bounded by two distinct endpoints [Wiki](https://en.wikipedia.org/wiki/Line_segment)  
 **Line2D** - a line is straight, has no thickness, extends in both directions without end (infintiifly) [Wiki](https://en.wikipedia.org/wiki/Line_coordinatest)  
 **Polygon2D** - a polygon is a plane figure that is described by a finite number of straight-line segments connected to form a closed polygonal chain or polygonal circuit described in 2D define by points, can query Segment2D [Wiki](https://en.wikipedia.org/wiki/Polygon)   
-**BoundingBox2D** -  described in 2D [Wiki](https://en.wikipedia.org/wiki/Minimum_bounding_box) could be query any geometry apart from Point2D.     
+**BoundingBox2D** -  described in 2D, it is always paraller to X,Y axis. Could be query any geometry apart from Point2D [Wiki](https://en.wikipedia.org/wiki/Minimum_bounding_box)       
 **Vector2D** -  described in 2D [Wiki](https://en.wikipedia.org/wiki/Euclidean_vector).   
 **ICurve2D** -  described in 2D.   
 **IGeometry2D** -  any object above in 2D.   
