@@ -22,7 +22,7 @@
 ### 3D - Spatial
 **Point3D** - a point is a primitive notion upon which the geometry is built, described in 3D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
 **Polygon3D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon)   
-**ICurve3D** -  described in 2D.   
+**ICurve3D** -  described in 3D.   
 **IGeometry3D** -  anyobject above in 3D.   
 **IGeometry** -  any object above in 2D or 3D.   
 
