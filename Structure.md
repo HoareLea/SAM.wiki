@@ -43,7 +43,9 @@
 ## Analytical
 
 **Edge2DLoop** - a 2D edge is a particular type of Curve2D. Belong to PlanarBoudry  [Wiki](https://en.wikipedia.org/wiki/Edge_(geometry))   
-**Edge2D** - an 3D edge is a particular type Curve3D. Belong to Opening  [Wiki] (https://en.wikipedia.org/wiki/Edge_(geometry))  
+**Edge2D** - an 2D edge is a particular type Curve2D. Belong to Opening  [Wiki] (https://en.wikipedia.org/wiki/Edge_(geometry))  
+**Edge3DLoop** - Edge3DLoop transform by plane  
+**Edge3D** - one item from Edge3DLoop in contains geometry and data ie. thermal bridges  
 **PlanarBoundary3D** - list of Edges2DLoop on a given plane and may include internal edges (as list of Edges2DLoops)       
 **Opening** - Window, Door, Rooflight belong to Panel made by Edges, could be converted to PlanarBoudry   
 **Panel** - Wall, Floor, Roof that might have Openings or Shade made by Edges, could be converted to PlanarBoudry, could be converted to Face for geometry only      
