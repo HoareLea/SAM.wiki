@@ -21,6 +21,7 @@
 
 ### 3D - Spatial, 
 **Point3D** - a point is a primitive notion upon which the geometry is built, described in 3D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
+**Segment3D** - made of two Point3D   
 **Polygon3D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon) like polyline but always planar: closed, closedPlanar, iplanar, isegmentable        
 **Polyline3D** - a polyline can be open and not planar, icruvable, isegmentable  
 **PolyCurve3D** - a polyline, maybe made from curves,icruvable    
