@@ -21,10 +21,13 @@
 
 ### 3D - Spatial
 **Point3D** - a point is a primitive notion upon which the geometry is built, described in 3D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
-**Polygon3D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon)   
+**Polygon3D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon) like polyline but always planar and closed     
+**Polyline3D** - a polyline can be open and not plana
+**PolyCurve3D** - a polyline, maybe made from curves   
+**PolyCurveLoop3D** - a polyline, maybe made from curves, always closed
 **ICurve3D** -  described in 3D.   
-**Surface** -  any bounded closed shape in 3D.
-**Face** -  planar representation so flap on plane described in 3D.
+**Surface** -  any bounded closed shape in 3D.   
+**Face** -  planar representation so flap on plane described in 3D but may contain curvy edges.   
 **SAMGeometry3D** -  anyobject above in 3D.   
 **SAMGeometry** -  any object above in 2D or 3D.   
 
