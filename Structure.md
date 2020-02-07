@@ -19,15 +19,21 @@
 **ICurve2D** -  described in 2D.   
 **IGeometry2D** -  any object above in 2D.   
 
-### 3D - Spatial
+### 3D - Spatial, 
 **Point3D** - a point is a primitive notion upon which the geometry is built, described in 3D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
-**Polygon3D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon) like polyline but always planar and closed     
-**Polyline3D** - a polyline can be open and not plana
-**PolyCurve3D** - a polyline, maybe made from curves   
-**PolyCurveLoop3D** - a polyline, maybe made from curves, always closed
+**Polygon3D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon) like polyline but always planar: closed, closedPlanar, iplanar, isegmentable        
+**Polyline3D** - a polyline can be open and not planar, icruvable, isegmentable  
+**PolyCurve3D** - a polyline, maybe made from curves,icruvable    
+**PolyCurveLoop3D** - a polyline, maybe made from curves, always closed,icruvable   
+**Circle3D** -  circle 2D on a specific plane, iplanar        
+**Triangle3d** -  Triangle2D on specific plane, icruvable, iplanar, isegmentable             
+**BoundingBox3d** -  box limited by min and max point, icruvable, isegmentable       
+**Vector3d** -  Vector in 3D    
+**Extrusion** - GH Loft, Revit - Extrudsion, so face extruded/lofted by vector   
+**Sphere** - Sphere, solid 
 **ICurve3D** -  described in 3D.   
-**Surface** -  any bounded closed shape in 3D.   
-**Face** -  planar representation so flap on plane described in 3D but may contain curvy edges.   
+**Surface** -  any bounded closed shape in 3D   
+**Face** -  planar representation so flap on plane described in 3D but may contain curvy edges, closed, closedPlanar, iplanar, icruvable   
 **SAMGeometry3D** -  anyobject above in 3D.   
 **SAMGeometry** -  any object above in 2D or 3D.   
 
