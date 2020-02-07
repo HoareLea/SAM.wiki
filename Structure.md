@@ -35,8 +35,10 @@
 **Surface** -  any bounded closed shape in 3D   
 **Face** -  planar representation so flap on plane described in 3D but may contain curvy edges, closed, closedPlanar, iplanar, icruvable   
 **SAMGeometry3D** -  anyobject above in 3D.   
-**SAMGeometry** -  any object above in 2D or 3D.   
-
+**SAMGeometry** -  any object above in 2D or 3D.  
+ 
+## Architectural
+**Levels** - list of Levels contrains elevation   
 
 ## Analytical
 
@@ -46,5 +48,4 @@
 **Opening** - Window, Door, Rooflight belong to Panel made by Edges, could be converted to PlanarBoudry   
 **Panel** - Wall, Floor, Roof that might have Openings or Shade made by Edges, could be converted to PlanarBoudry, could be converted to Face for geometry only      
 **Space** - Manifold/ watertight Space belong to Building, made by Panels  [Wiki](https://en.wikipedia.org/wiki/Topological_space)  
-**Levels** - list of Levels contrains elevation       
 **Model** - cluster of one or more spaces and panels, contains Levels    
