@@ -34,7 +34,7 @@
 **Sphere** - Sphere, solid 
 **ICurve3D** -  described in 3D.   
 **Surface** -  any bounded closed shape in 3D   
-**Face** -  planar representation so flap on plane described in 3D but may contain curvy edges, closed, closedPlanar, iplanar, icruvable   
+**Face** -  planar representation so flat on plane described in 3D but may contain curvy edges, includes edges, inernal, closed, closedPlanar, iplanar, icruvable   
 **SAMGeometry3D** -  anyobject above in 3D.   
 **SAMGeometry** -  any object above in 2D or 3D.  
  
@@ -47,8 +47,8 @@
 **Edge2D** - an 2D edge is a particular type Curve2D. Belong to Opening  [Wiki] (https://en.wikipedia.org/wiki/Edge_(geometry))  
 **Edge3DLoop** - Edge3DLoop transform by plane  
 **Edge3D** - one item from Edge3DLoop in contains geometry and data ie. thermal bridges  
-**PlanarBoundary3D** - list of Edges2DLoop on a given plane and may include internal edges (as list of Edges2DLoops)       
+**PlanarBoundary3D** - list of BoundaryEdges2DLoop on a given plane and may include internal edges (as list of Edges2DLoops)       
 **Opening** - Window, Door, Rooflight belong to Panel made by Edges, could be converted to PlanarBoudry   
-**Panel** - Wall, Floor, Roof that might have Openings or Shade made by Edges, could be converted to PlanarBoudry, could be converted to Face for geometry only      
+**Panel** - Wall, Floor, Roof that might have Openings or Shade, is made of PlanarBoundary3D and could be converted to Face for geometry only      
 **Space** - Manifold/ watertight Space belong to Building, made by Panels  [Wiki](https://en.wikipedia.org/wiki/Topological_space)  
 **Model** - cluster of one or more spaces and panels, contains Levels    
