@@ -17,12 +17,13 @@
 
 **BoundingBox2D** -  described in 2D, it is always parallel to X,Y-axis. Could be query any geometry apart from Point2D [Wiki](https://en.wikipedia.org/wiki/Minimum_bounding_box)    
 **ICurve2D** -  described in 2D.   
-**IGeometry2D** -  any object above in 2D.   
+**ISAMGeometry2D** -  interfaceany geometry object above in 2D.   
+**SAMGeometry2D** -  class any geometry object above in 2D. 
 
 ### 3D - Spatial, 
 **Point3D** - a point is a primitive notion upon which the geometry is built, described in 3D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
 **Segment3D** - made of two Point3D   
-**Polygon3D** - a polygon is a plane figure that is described by a finite number of straight line segments connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon) like polyline but always planar: closed, closedPlanar, iplanar, isegmentable        
+       
 **Polyline3D** - a polyline can be open and not planar, icruvable, isegmentable  
 **PolyCurve3D** - a polyline, maybe made from curves,icruvable    
 **PolyCurveLoop3D** - a polyline, maybe made from curves, always closed,icruvable   
@@ -34,8 +35,10 @@
 **Sphere** - Sphere, solid 
 **ICurve3D** -  described in 3D.   
 **Surface** -  any bounded closed shape in 3D   
-**Face** -  planar representation so flat on plane described in 3D but may contain curvy edges, includes edges, inernal, closed, closedPlanar, iplanar, icruvable   
-**SAMGeometry3D** -  anyobject above in 3D.   
+
+**Polygon3D** - a polygon is a plane figure that is described by a finite number of segments (line connected by 2 points) connected to form a closed polygonal chain or polygonal circuit described in 3D.[Wiki](https://en.wikipedia.org/wiki/Polygon) like polyline but always planar: closed, closedPlanar, iplanar, isegmentable 
+**Face3D** -  planar representation so flat on the plane described in 3D but may contain curvy edges, from PlanarBoundary3D we can extract Face3D and Face3D is made from Polygon3D and  includes edges, internal, closed, closedPlanar, iplanar, icruvable  
+**SAMGeometry3D** -  any object above in 3D.   
 **SAMGeometry** -  any object above in 2D or 3D.  
  
 ## Architectural
@@ -43,10 +46,10 @@
 
 ## Analytical
 
-**Edge2DLoop** - a 2D edge is a particular type of Curve2D. Belong to PlanarBoudry  [Wiki](https://en.wikipedia.org/wiki/Edge_(geometry))   
-**Edge2D** - an 2D edge is a particular type Curve2D. Belong to Opening  [Wiki] (https://en.wikipedia.org/wiki/Edge_(geometry))  
-**Edge3DLoop** - Edge3DLoop transform by plane  
-**Edge3D** - one item from Edge3DLoop in contains geometry and data ie. thermal bridges  
+**BoundaryEdge2DLoop** - a 2D edge is a particular type of Curve2D. Belong to PlanarBoudry  [Wiki](https://en.wikipedia.org/wiki/Edge_(geometry))   
+**BoundaryEdge2D** - an 2D edge is a particular type Curve2D. Belong to Opening  [Wiki] (https://en.wikipedia.org/wiki/Edge_(geometry))  
+**BoundaryEdge3DLoop** - BoundaryEdge3DLoop transform by plane  
+**BoundaryEdge3D** - one item from BoundaryEdge3DLoop in contains geometry and data ie. thermal bridges  
 **PlanarBoundary3D** - list of BoundaryEdges2DLoop on a given plane and may include internal edges (as list of Edges2DLoops)       
 **Opening** - Window, Door, Rooflight belong to Panel made by Edges, could be converted to PlanarBoudry   
 **Panel** - Wall, Floor, Roof that might have Openings or Shade, is made of PlanarBoundary3D and could be converted to Face for geometry only      
