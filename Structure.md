@@ -57,4 +57,4 @@
 **Model** - cluster of one or more spaces and panels, contains Levels    
 
 ## Samples
-![Get Polyline form Planel](https://user-images.githubusercontent.com/26113670/82590880-5b74c380-9b96-11ea-808b-798f69525b59.png)
+![Get Polyline form Planel](https://user-images.githubusercontent.com/26113670/82592035-279a9d80-9b98-11ea-918c-59a5a997f55e.png)
