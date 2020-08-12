@@ -10,3 +10,6 @@ Use the `Inspect` component to query any object
 
 Colours:
 ![Edges](https://user-images.githubusercontent.com/26113670/90009714-7dae4700-dc96-11ea-80e5-d2e82519f212.png)
+
+PanelType:  
+![PanelType Colors](https://user-images.githubusercontent.com/14005893/31637567-2ab03456-b2c7-11e7-8293-29285f8341ea.png)
