@@ -21,3 +21,7 @@ Colours:
 
 PanelType:  
 ![PanelType Colors](https://user-images.githubusercontent.com/14005893/31637567-2ab03456-b2c7-11e7-8293-29285f8341ea.png)
+
+
+***
+
