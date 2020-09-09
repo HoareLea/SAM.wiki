@@ -24,4 +24,7 @@ PanelType:
 
 
 ***
+In Construction Material as build from inside out
+![Material Rule](https://user-images.githubusercontent.com/26113670/92572622-96e9e980-f27c-11ea-9846-bc66a4d62c32.png)
 
+so for the internal floors, we build from the ceiling void side
