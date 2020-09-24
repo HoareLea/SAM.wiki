@@ -12,3 +12,6 @@ Welcome to SAM Documentation here is some definitions:
 `_Input` - input Required   
 `Input_` - input Optional   
 `_Input_` - input Default
+
+### Panel  
+`Tilt` - angle in degrees, Floor = 180deg, Roof,Ceiling = 0 deg , Wall = 90 deg  
