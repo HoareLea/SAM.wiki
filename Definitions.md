@@ -15,3 +15,8 @@ Welcome to SAM Documentation here is some definitions:
 
 ### Panel  
 `Tilt` - angle in degrees, Floor = 180deg, Roof,Ceiling = 0 deg , Wall = 90 deg  
+
+### Profiles
+`Category` - the highest level - anything at the moment for IC is  ProfileGroup, but could be also ProfileType   
+`ProfileGroup` - Undefined, Gain, Thermostat, Humidistat   
+`ProfileType` - lowest level: Undefined, Occupancy, EquipmentSensible, EquipmentLatent, Lighting, Infiltration, Pollutant, Heating, Cooling, Humidification, Dehumidification, Other
