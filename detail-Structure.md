@@ -58,3 +58,15 @@
 
 ## Samples
 ![Get Polyline form Planel](https://user-images.githubusercontent.com/26113670/82592035-279a9d80-9b98-11ea-918c-59a5a997f55e.png)
+
+
+## SAM  Core
+
+Panel-> | PlanarBoundary3D-> | Face3D-> | Polygon3D 
+------------ | ------------- | ------------- | -------------
+*SAM.Analytical* | *SAM.Analytical* | *SAM.Geometry* | *SAM.Geometry*
+PlanarBoundary3D  | BoundaryEdges2DLoop | Edge IClosed2D+Plane | Closed
+N/A  | BoundaryEdge2D | ExternalEdge IClosed2D+Plane | Planar
+N/A  | N/A| InternalEdge IClosed2D+Plane | Segmentable
+
+Test
