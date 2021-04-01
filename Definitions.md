@@ -1,22 +1,25 @@
-Welcome to SAM Documentation here is some definitions:
+Welcome to the SAM Documentation here are some definitions:
 
-## Naming Convention and Definition
+## Naming Conventions and Definitions
 
-### Operation on Parameters  
-**Add** - add a parameter to a list/collection, if already exist will not be added  
-**Modify** - modify, update the value of a parameter  
-**Remove** - remove, delet a parameter  
-**Append** - add to the end of a list/collection  
+### Operations on Parameters  
+**Add** - adds a parameter to a list/collection, if it already exists, it will not be added  
+**Modify** - updates the value of a parameter  
+**Remove** - removes/deletes a parameter  
+**Append** - adds ___ to the end of a list/collection  
 
 ### Grasshopper Nodes explained  
-`_Input` - input Required   
-`Input_` - input Optional   
-`_Input_` - input Default
+`_Input` - the input is required   
+`Input_` - the input is optional   
+`_Input_` - the input is set by default
 
 ### Panel  
-`Tilt` - angle in degrees, Floor = 180deg, Roof,Ceiling = 0 deg , Wall = 90 deg  
-
+`Tilt` - angles in degrees:
+ * Floor = 180° 
+ * Roof/Ceiling = 0°
+ *  Wall = 90°
+  
 ### Profiles
-`Category` - the highest level - anything at the moment for IC is  ProfileGroup, but could be also ProfileType   
+`Category` - the highest level - anything, at the moment, for the IC is a ProfileGroup, but it can also be a ProfileType   
 `ProfileGroup` - Undefined, Gain, Thermostat, Humidistat   
 `ProfileType` - lowest level: Undefined, Occupancy, EquipmentSensible, EquipmentLatent, Lighting, Infiltration, Pollutant, Heating, Cooling, Humidification, Dehumidification, Other
