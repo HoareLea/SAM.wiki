@@ -2,16 +2,16 @@
 
 Welcome to the SAM wiki!
 
-Currently tested on Rhino 6 (6.32.20340.21001), Rhino 7 and Revit 2020, 2021
+It is currently tested on Rhino 6 (6.32.20340.21001), Rhino 7 and Revit 2020 and 2021
 
-SAM is a workflow that allows you to run, generate simulation model in Revit, Rhino -> generate SAM Analytical Model in GH and sent to gbXML, gem, Honeybee and Tas. All results and assumption are stored in the model and can be sent to Revit. So in fact having Rhino model can be used to generate Revit model with geometry and data.
+SAM is a workflow that allows you to run and generate simulation models in Revit and Rhino -> it generates SAM Analytical Models in GH and is able to send them to gbXML, gem, Honeybee and Tas. Additionally, all of the results and assumptions are stored in the model and can be sent to Revit. So, by having a Rhino model, you can now generate it to a Revit model with the geometry and data.
 
-SAM is using SI units apart from temperature, it is in degC.
+SAM also uses SI units apart from temperature, which is in degrees Celsius.
 
 ***
 
 
-We can see here generic approach and [structure](https://user-images.githubusercontent.com/26113670/90009012-32dfff80-dc95-11ea-9eab-c442548d13d4.png)
+Down below the generic approach and [structure](https://user-images.githubusercontent.com/26113670/90009012-32dfff80-dc95-11ea-9eab-c442548d13d4.png) can be seen.
 
 ![Structure](https://user-images.githubusercontent.com/26113670/90009012-32dfff80-dc95-11ea-9eab-c442548d13d4.png)
 
@@ -31,10 +31,10 @@ PanelType:
 
 
 ***
-In Construction Material as build from inside out
+In Construction Material we can build in layers from the inside to the outside. 
 ![Material Rule](https://user-images.githubusercontent.com/26113670/92572622-96e9e980-f27c-11ea-9846-bc66a4d62c32.png)
 
-so for the internal floors, we build from the ceiling void side
+So, we can build the internal floors from the ceiling void side.
 
 ***
 Panel Tilt 
