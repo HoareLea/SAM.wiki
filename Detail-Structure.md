@@ -3,25 +3,25 @@
 ## Geometry
 
 ### 2D - Planar
-**Point2D** - a point is a primitive notion upon which the geometry is built, described in 2D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
-**Line2D** - a line is straight, has no thickness, extends in both directions without end (infinity) [Wiki](https://en.wikipedia.org/wiki/Line_coordinatest)  
+**Point2D** - a point that is a primitive notion upon which the geometry is built, and is described in 2D ([Wikipedia](https://en.wikipedia.org/wiki/Point_(geometry)))  
+**Line2D** - a straight line, which has no thickness, and extends in both directions without end (in infinity) ([Wikipedia](https://en.wikipedia.org/wiki/Line_coordinatest))  ## 
 **Vector2D** -  described in 2D [Wiki](https://en.wikipedia.org/wiki/Euclidean_vector). 
 
-**Segment2D** - a line segment is a part of a line that is bounded by two distinct endpoints [Wiki](https://en.wikipedia.org/wiki/Line_segment)  
-**Polygon2D** - a polygon is a plane figure that is described by a finite number of straight-line segments connected to form a closed polygonal chain or polygonal circuit described in 2D define by points, can query Segment2D [Wiki](https://en.wikipedia.org/wiki/Polygon)   
+**Segment2D** - a part of a line that is bound by two distinct endpoints ([Wikipedia](https://en.wikipedia.org/wiki/Line_segment))  
+**Polygon2D** - a plane figure that is described by a finite number of straight-line segments connected to form a closed polygonal chain or polygonal circuit described by 2D defined points, this can query Segment2D [Wiki](https://en.wikipedia.org/wiki/Polygon)   
    
-**Rectangle2D** - described in 2D, like BoundingBox2D but it does not need to be parallel to X,Y-axis
-**Triangle2D** -  described in 2D.  
-**Circle2D** -  described in 2D.  
-**Arc2D** -  described in 2D [Wiki](https://en.wikipedia.org/wiki/Arc_(geometry)).  
+**Rectangle2D** - is described in 2D,and, is similar to a BoundingBox2D but does not need to be parallel to X and Y-axis.
+**Triangle2D** -  is described in 2D.  
+**Circle2D** -  is described in 2D.  
+**Arc2D** -  is described in 2D ([Wikipedia](https://en.wikipedia.org/wiki/Arc_(geometry))).  
 
-**BoundingBox2D** -  described in 2D, it is always parallel to X,Y-axis. Could be query any geometry apart from Point2D [Wiki](https://en.wikipedia.org/wiki/Minimum_bounding_box)    
-**ICurve2D** -  described in 2D.   
-**ISAMGeometry2D** -  interfaceany geometry object above in 2D.   
+**BoundingBox2D** -  is described in 2D, and is always parallel to X and Y-axis. This can query any geometry apart from Point2D [Wiki](https://en.wikipedia.org/wiki/Minimum_bounding_box)    
+**ICurve2D** -  is described in 2D.   
+**ISAMGeometry2D** -  interface any geometry object above in 2D.   
 **SAMGeometry2D** -  class any geometry object above in 2D. 
 
 ### 3D - Spatial, 
-**Point3D** - a point is a primitive notion upon which the geometry is built, described in 3D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
+**Point3D** - a point is a primitive notion upon which the geometry is built, it is described in 3D [Wiki](https://en.wikipedia.org/wiki/Point_(geometry))  
 **Segment3D** - made of two Point3D   
        
 **Polyline3D** - a polyline can be open and not planar, icruvable, isegmentable  
