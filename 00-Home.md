@@ -4,6 +4,8 @@ Welcome to the SAM wiki!
 
 _currently tested on Rhino 6, Rhino 7 and Revit 2020, 2021, 2022_
 
+# Sustainable Analytical Model (SAM)
+
 The workflow that SAM enables can significantly improve the design process, as it allows for faster communication between architects and engineers, improves the documentation process, and increases the overall quality of the models.
 
 The SAM workflow also brings MEP and building physics engineers closer together, where the geometry and data underlying their simulations is co-created and maintained in a common environment (single source of truth). This minimises the typical silo-ed approach where the underlying assumptions in the thermal model on which calculations are based are encapsulated within a model file that MEP engineers would not interrogate or modify. Moving the geometry and simulation parametersto the BIM environment makes them visible and much easier for the wider design team to review, modify, and QA. Full calculation documentation, in the form of PDFs, is automatically produced in a format that is suitable for internal and external issues.
