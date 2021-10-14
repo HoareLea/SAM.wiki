@@ -1,6 +1,8 @@
 <img src="https://user-images.githubusercontent.com/26113670/109422479-9e8c7e80-79d3-11eb-8a88-9cf7f2ca0b1e.png" width="800">
 
-Welcome to the SAM wiki!
+# Welcome to the SAM wiki!
+
+SAM is a workflow allows you to run and generate simulation models in Revit and Rhino -> it generates SAM Analytical Models in GH and is able to send them to gbXML, gem, Honeybee and Tas. Additionally, all of the results and assumptions are stored in the model and can be sent to Revit. So, by having a Rhino model, you can now generate it to a Revit model with the geometry and data.
 
 _currently tested on Rhino 6, Rhino 7 and Revit 2020, 2021, 2022_
 
@@ -48,7 +50,7 @@ Currently there are various methods to create an Adjacency Cluster which keeps i
 
 ***
 
-SAM is a workflow allows you to run and generate simulation models in Revit and Rhino -> it generates SAM Analytical Models in GH and is able to send them to gbXML, gem, Honeybee and Tas. Additionally, all of the results and assumptions are stored in the model and can be sent to Revit. So, by having a Rhino model, you can now generate it to a Revit model with the geometry and data.
+
 
 SAM also uses SI units apart from temperature, which is in degrees Celsius.
 
