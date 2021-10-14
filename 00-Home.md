@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/26113670/109422479-9e8c7e80-79d3-11eb-8a88-9cf7f2ca0b1e.png" width="800">
 
-![](https://user-images.githubusercontent.com/26113670/137307973-e4b5c6e0-05e9-430c-8dff-425eab81c41d.png)
+![](https://user-images.githubusercontent.com/26113670/137308209-37bdbd84-0325-4465-985d-feec21273709.png)
 
 # Welcome to the SAM wiki!
 
