@@ -4,7 +4,7 @@ Welcome to the SAM wiki!
 
 _currently tested on Rhino 6, Rhino 7 and Revit 2020, 2021, 2022_
 
-# Sustainable Analytical Model (SAM)
+# Sustainable Analytical Model (SAM) - Roadmap
 
 ### SAM 1.0 - geometry - COMPLETED  <br /> <img src="https://user-images.githubusercontent.com/26113670/137283249-304fdf3f-cb1a-428a-9b9d-1beff125935d.png" height="142">
 ### SAM 2.0 - dynamic simulation - WIP <br /> <img src="https://user-images.githubusercontent.com/26113670/137288903-10686128-0958-4083-8905-6bcd67912246.png" height="142">
