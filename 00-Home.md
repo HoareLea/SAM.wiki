@@ -1,5 +1,7 @@
 <img src="https://user-images.githubusercontent.com/26113670/109422479-9e8c7e80-79d3-11eb-8a88-9cf7f2ca0b1e.png" width="800">
 
+![](https://user-images.githubusercontent.com/26113670/137307973-e4b5c6e0-05e9-430c-8dff-425eab81c41d.png)
+
 # Welcome to the SAM wiki!
 
 SAM is a workflow allows you to run and generate simulation models in Revit and Rhino -> it generates SAM Analytical Models in GH and is able to send them to gbXML, gem, Honeybee and Tas. Additionally, all of the results and assumptions are stored in the model and can be sent to Revit. So, by having a Rhino model, you can now generate it to a Revit model with the geometry and data.
