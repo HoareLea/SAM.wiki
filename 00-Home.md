@@ -6,8 +6,9 @@ _currently tested on Rhino 6, Rhino 7 and Revit 2020, 2021, 2022_
 
 # Sustainable Analytical Model (SAM)
 
-### SAM 1.0 - geometry
-### SAM 2.0 - dynamic simulation
+### SAM 1.0 - geometry - COMPLETED  <br /> <img src="https://user-images.githubusercontent.com/26113670/137283249-304fdf3f-cb1a-428a-9b9d-1beff125935d.png" height="142">
+### SAM 2.0 - dynamic simulation - WIP <br /> <img src="https://user-images.githubusercontent.com/26113670/137288903-10686128-0958-4083-8905-6bcd67912246.png" height="142">
+
 ### SAM 3.0 - HVAC systems (component based plant modeller) [inspiration1](https://www.trane.com/cps/uploads/userfiles/educationalresources/admapn016en_0905.pdf)
 ![systems](https://user-images.githubusercontent.com/26113670/137286033-0781e75d-8e2d-44a1-8108-c924cd84ca32.png)
 ### SAM 4.0 - controls logic 
