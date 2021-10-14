@@ -8,7 +8,7 @@ _currently tested on Rhino 6, Rhino 7 and Revit 2020, 2021, 2022_
 
 ### SAM 1.0 - geometry
 ### SAM 2.0 - dynamic simulation
-### SAM 3.0 - HVAC systems (component based plant modeller)
+### SAM 3.0 - HVAC systems (component based plant modeller) [inspiration1](https://www.trane.com/cps/uploads/userfiles/educationalresources/admapn016en_0905.pdf)
 ### SAM 4.0 - controls logic 
 ### SAM 5.0 - Digital Twin
 
