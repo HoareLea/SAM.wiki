@@ -23,3 +23,9 @@ Welcome to the SAM Documentation here are some definitions:
 `Category` - the highest level - anything, at the moment, for the IC is a ProfileGroup, but it can also be a ProfileType   
 `ProfileGroup` - Undefined, Gain, Thermostat, Humidistat   
 `ProfileType` - lowest level: Undefined, Occupancy, EquipmentSensible, EquipmentLatent, Lighting, Infiltration, Pollutant, Heating, Cooling, Humidification, Dehumidification, Other
+
+### Operations on Lists (unique objects)  
+_we do not allow duplicated objects so each item is unique_   
+**Add** - adds only unique objects to a list, *if does not exist already in the current list   
+**Modify** - adds an object to a list, if it already exists, will replace with the new object with data   
+**Remove** - removes/deletes a object  
