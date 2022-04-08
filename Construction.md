@@ -1,5 +1,5 @@
 # Construction
-This is the type that contains Construction Layers which is information about materials
+This is the type that contains Construction Layers which is information about materials. Is always attached to Panel but can also be attached to Analytical Model as storage to be used later. 
 ## Construction Layers
 Consist of Material Name and thickness does not store any material property
 # Materials
