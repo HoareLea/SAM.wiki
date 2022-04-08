@@ -1,0 +1,10 @@
+# Space
+This is the type that contains information about space including Location Point, Name, could have Volume, Floor Area and Internal Codition
+## Internal Condition
+Consist of all property about room condition and gains
+## Profiles
+Ar stored in Profiles Libray inside Analytical Model and contain detailed information about each profile. 
+#### Yearly Profile
+This is a list of parameters required by Tas to run the simulation:
+#### Hourly profile
+This is a list of parameters required by Tas to run the simulation:
