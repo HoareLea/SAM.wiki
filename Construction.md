@@ -4,9 +4,9 @@ This is the type that contains Construction Layers which is information about ma
 Consist of Material Name and thickness does not store any material property
 # Materials
 Ar stored in Material Libray inside Analytical Model and contain detailed information about each material can be gas, opaque or transparent. 
-## Gas Material
-This is a list of parameters required by Tas to run the simulation:
 ## Opaque material
-This is a list of parameters required by Tas to run the simulation:
+This is a list of parameters required by Tas to run the simulation: [link](https://docs.edsl.net/9.5.2/TBD/CoreConcepts/Constructions.html#opaque-materials)
 ## Transparent Material
-This is a list of parameters required by Tas to run the simulation:
+This is a list of parameters required by Tas to run the simulation: [link](https://docs.edsl.net/9.5.2/TBD/CoreConcepts/Constructions.html#transparent-materials)
+## Gas Material
+This is a list of parameters required by Tas to run the simulation: [link](https://docs.edsl.net/9.5.2/TBD/CoreConcepts/Constructions.html#gas-layers)
