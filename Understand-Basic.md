@@ -1,5 +1,6 @@
 ***
-
+SAM Hierarchy
+![structure](https://user-images.githubusercontent.com/26113670/201380991-5d1816aa-8f5e-4439-9b77-afb23ba5e5d6.png)
 
 Down below the generic approach and [structure](https://user-images.githubusercontent.com/26113670/90009012-32dfff80-dc95-11ea-9eab-c442548d13d4.png) can be seen.
 
