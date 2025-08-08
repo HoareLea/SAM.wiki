@@ -1,8 +1,8 @@
 # Installation Steps and tools required for full capability
 
-1. Revit 2020 or higher
+1. Revit 2025 or higher
 
-1. Rhino 7 
+1. Rhino 8 
 
 1. [Rhino.Inside Revit](https://www.rhino3d.com/download/rhino.inside-revit/1/latest)
 
